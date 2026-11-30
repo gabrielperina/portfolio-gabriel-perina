@@ -64,7 +64,7 @@ const pt = {
   projects: {
     eyebrow: "05 — Projetos",
     title: "Projetos selecionados",
-    description: "Trabalhos futuros serão apresentados com contexto, decisões técnicas e detalhes de implementação.",
+    description: "Projetos autorais que transformam ideias em experiências digitais, com atenção à interface, tecnologia e experiência do usuário.",
     viewAll: "Ver todos",
     viewProject: "Ver projeto",
     imageAlt: (title: string) => `Imagem do projeto ${title}`,
@@ -168,7 +168,7 @@ const en: Dictionary = {
   projects: {
     eyebrow: "05 — Projects",
     title: "Selected projects",
-    description: "Upcoming work will be presented with context, technical decisions and implementation details.",
+    description: "Independent projects turning ideas into digital experiences, with attention to interface, technology and user experience.",
     viewAll: "View all",
     viewProject: "View project",
     imageAlt: (title: string) => `Image of the ${title} project`,

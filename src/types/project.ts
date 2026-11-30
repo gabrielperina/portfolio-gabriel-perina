@@ -6,6 +6,8 @@ export interface Project {
   technologies: string[];
   githubUrl?: string;
   liveUrl?: string;
+  /** Opens the project directly from its portfolio card in a new tab. */
+  externalUrl?: string;
   featured?: boolean;
   context?: string;
   problem?: string;
